@@ -1,0 +1,6 @@
+{
+  "name": "Younis Mobile",
+  "description": "Official mobile portal app for Younis Mobile Shahdara with built-in downloads, APK sharing for easy installation, and social media integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
